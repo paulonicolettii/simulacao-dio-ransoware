@@ -10,7 +10,7 @@ Tudo isso foi testado só na minha própria máquina, em ambiente de laboratóri
 
 - Rodei o `ransoware.py` em cima dos arquivos de `test_files/`: ele criptografou certinho e gerou a chave e a nota de resgate.
 - Rodei o `descriptografar.py` logo depois, com a mesma chave: os arquivos voltaram exatamente como estavam antes. O ciclo completo funcionou.
-- Cheguei a escrever e testar o keylogger (captura de teclado com `pynput`, e a versão com envio por e-mail usando `smtplib`), também só localmente, numa conta de e-mail criada exclusivamente pra esse teste. Funcionou, mas por questão de segurança decidi não deixar esse código publicado no repositório (explico o motivo na seção abaixo).
+- Cheguei a escrever o keylogger (captura de teclado com `pynput`, e a versão com envio por e-mail usando `smtplib`), testando localmente, numa conta de e-mail criada exclusivamente pra isso. Não consegui confirmar o envio funcionando de ponta a ponta: na hora de configurar a conta de teste, o Google pediu uma verificação de identidade que não deu pra completar. De qualquer forma, não ia publicar esse código funcionando, por questão de segurança (explico o motivo na seção abaixo).
 
 ## O que tem em `MALWARE/`
 
@@ -41,7 +41,7 @@ O `ransoware.py` cria `chave.key` e uma `LEIA ISSO.txt` com a mensagem de resgat
 
 ## Sobre o keylogger: por que não tem código funcionando aqui
 
-O desafio pede pra programar a captura de teclas, deixar isso furtivo e mandar por e-mail automaticamente. Eu tentei fazer essa parte completa. Escrevi o script usando `pynput` pra capturar teclado e `smtplib` pra mandar o log por e-mail a cada minuto, criei uma conta de e-mail só pra esse teste. Na hora de configurar a verificação em duas etapas da conta pra gerar a senha de app, o Google começou a travar e pedir verificação extra...
+O desafio pede pra programar a captura de teclas, deixar isso furtivo e mandar por e-mail automaticamente. Eu tentei fazer essa parte completa. Escrevi o script usando `pynput` pra capturar teclado e `smtplib` pra mandar o log por e-mail a cada minuto, criei uma conta de e-mail só pra esse teste. Na hora de configurar a conta de teste pra gerar a senha de app, o Google pediu uma verificação de identidade ("Não foi possível confirmar sua identidade") que não consegui completar, e por isso não confirmei o envio do e-mail funcionando de ponta a ponta. De qualquer forma, mesmo que tivesse resolvido o travamento, cheguei à conclusão de que não faz sentido publicar essa parte funcionando.
 
 Por isso, decidi documentar em vez de deixar o código pronto:
 

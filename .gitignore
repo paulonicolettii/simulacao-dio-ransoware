@@ -1,0 +1,6 @@
+Keylogger/
+MALWARE/chave.key
+MALWARE/LEIA ISSO.txt
+__pycache__/
+.venv/
+*.py[cod]
